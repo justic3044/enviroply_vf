@@ -1,0 +1,3 @@
+<?php
+// Retrieve data from the database
+...
