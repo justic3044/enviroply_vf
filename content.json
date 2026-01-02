@@ -1,0 +1,60 @@
+{
+    "hero": {
+        "title": "Creating Safer Environments for a Sustainable Future",
+        "subtitle": "We provide comprehensive environmental health and safety solutions tailored to your organization's unique needs."
+    },
+    "about": {
+        "title": "Mission Driven. Future Focused.",
+        "text": "At Enviroply, our mission is to safeguard human health and the environment through rigorous scientific analysis. We act as partners in your journey towards operational excellence."
+    },
+    "services": [
+        {
+            "id": "svc_air_quality",
+            "title": "Air Quality",
+            "short_desc": "Indoor air quality testing and industrial hygiene monitoring.",
+            "long_desc": "We use state-of-the-art equipment to test indoor air quality (IAQ) for mold, VOCs, allergens, and industrial pollutants to ensure a safe breathing environment.",
+            "features": [
+                "Mold Spore Trap Analysis",
+                "VOC & Formaldehyde Testing",
+                "Industrial Hygiene Monitoring",
+                "HVAC Inspection"
+            ]
+        },
+        {
+            "id": "svc_water_safety",
+            "title": "Water Safety",
+            "short_desc": "Legionella risk assessments and potable water testing.",
+            "long_desc": "Comprehensive water management programs designed to prevent Legionella outbreaks and ensure potable water safety in commercial and industrial buildings.",
+            "features": [
+                "Legionella Risk Assessments",
+                "Water Sampling & Testing",
+                "Cooling Tower Audits",
+                "Remediation Protocols"
+            ]
+        },
+        {
+            "id": "svc_hs_comp",
+            "title": "H&S Compliance",
+            "short_desc": "Workplace safety audits, OSHA compliance, and training.",
+            "long_desc": "Navigate complex OSHA regulations with our expert auditing and training services designed to minimize liability and maximize worker safety.",
+            "features": [
+                "Mock OSHA Audits",
+                "Safety Program Development",
+                "Employee Training Modules",
+                "Ergonomic Assessments"
+            ]
+        },
+        {
+            "id": "svc_sustain",
+            "title": "Sustainable Consulting",
+            "short_desc": "Carbon footprint reduction and ESG strategy implementation.",
+            "long_desc": "Strategic guidance to help your organization reduce its carbon footprint, meet ESG goals, and improve energy efficiency.",
+            "features": [
+                "Carbon Footprint Analysis",
+                "Waste Reduction Strategies",
+                "LEED Certification Support",
+                "Sustainability Reporting"
+            ]
+        }
+    ]
+}

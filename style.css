@@ -1,0 +1,51 @@
+
+:root {
+    --primary-color: #2E8B57;
+    --secondary-color: #20B2AA;
+    --dark-bg: #1a1a1a;
+    --light-bg: #f8f9fa;
+    --text-color: #333;
+}
+body { font-family: 'Poppins', sans-serif; color: var(--text-color); overflow-x: hidden; }
+.navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 15px rgba(0,0,0,0.05); padding: 15px 0; transition: all 0.3s ease; }
+#admin-nav { background-color: #212529 !important; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+.navbar-brand img { height: 40px; }
+.nav-link { color: var(--text-color); font-weight: 500; margin: 0 10px; transition: color 0.3s; }
+.nav-link:hover { color: var(--primary-color); }
+.btn-custom { background-color: var(--primary-color); color: white; border-radius: 5px; padding: 10px 25px; border: none; transition: transform 0.2s, background-color 0.2s; }
+.btn-custom:hover { background-color: #256f46; transform: translateY(-2px); color: white; }
+.btn-outline-custom { border: 2px solid var(--primary-color); color: var(--primary-color); padding: 8px 23px; border-radius: 5px; font-weight: 600; }
+.btn-outline-custom:hover { background-color: var(--primary-color); color: white; }
+#hero { padding: 120px 0 80px; background: linear-gradient(135deg, #f0fdf4 0%, #fff 100%); position: relative; overflow: hidden; }
+.blob { position: absolute; z-index: 0; opacity: 0.1; filter: blur(40px); }
+.blob-1 { top: -10%; left: -10%; width: 500px; height: 500px; background: var(--primary-color); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+.blob-2 { bottom: 10%; right: -5%; width: 400px; height: 400px; background: var(--secondary-color); border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+.hero-content { position: relative; z-index: 1; }
+.core-services-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-left: 5px solid var(--primary-color); }
+.core-service-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #eee; color: #555; transition: padding-left 0.3s; }
+.core-service-item:hover { padding-left: 10px; color: var(--primary-color); cursor: default; }
+.core-service-item:last-child { border-bottom: none; }
+#services { padding: 80px 0; background-color: #fff; }
+.service-card { border: none; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s, box-shadow 0.3s; height: 100%; cursor: pointer; background: #fff; }
+.service-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+#about { padding: 80px 0; background-color: #f8fdf9; }
+.team-slider-container { margin-top: 50px; position: relative; }
+.team-card { background: white; border-radius: 15px; padding: 30px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin: 15px; max-width: 400px; margin-left: auto; margin-right: auto; }
+.team-img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid var(--primary-color); }
+.carousel-control-prev, .carousel-control-next { width: 5%; opacity: 0; }
+#contact { padding: 80px 0; }
+.contact-card { background: white; padding: 40px; border-radius: 15px; text-align: center; border: 1px solid #eee; transition: 0.3s; }
+.contact-card:hover { border-color: var(--primary-color); background: #f0fdf4; }
+footer { background-color: var(--dark-bg); color: #ccc; padding: 60px 0 20px; }
+footer h5 { color: white; margin-bottom: 20px; font-weight: 600; }
+footer ul { list-style: none; padding: 0; }
+footer ul li { margin-bottom: 10px; }
+footer a { color: #ccc; text-decoration: none; transition: 0.3s; }
+footer a:hover { color: var(--primary-color); padding-left: 5px; }
+.social-icons a { display: inline-flex; justify-content: center; align-items: center; width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; margin-right: 10px; transition: 0.3s; }
+.social-icons a:hover { background: var(--primary-color); color: white; }
+#admin-panel { background-color: #f0f2f5; min-height: 100vh; }
+input[readonly] { background-color: #e9ecef; cursor: not-allowed; color: #6c757d; }
+.service-item { transition: all 0.3s ease; }
+.service-item:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1) !important; }
+.sticky-top { z-index: 1020; }
